@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# default report output (may hold real transaction data if run against a real CSV)
+moneyleak_report.html
